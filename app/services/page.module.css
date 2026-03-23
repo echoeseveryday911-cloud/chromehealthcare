@@ -1,0 +1,12 @@
+.page {
+  padding-top: var(--space-12);
+}
+
+.hero {
+  margin-bottom: var(--space-12);
+}
+
+.hero h1 {
+  font-size: clamp(2.2rem, 4vw, 3.8rem);
+  margin-bottom: var(--space-4);
+}

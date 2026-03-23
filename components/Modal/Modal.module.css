@@ -1,0 +1,64 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  padding: var(--space-4);
+  background: rgba(20, 31, 45, 0.45);
+  backdrop-filter: blur(4px);
+  animation: fade-in 0.3s var(--ease-out);
+}
+
+.modal {
+  width: min(520px, 100%);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-8);
+  animation: pop-up 0.3s var(--ease-out);
+}
+
+.modal h3 {
+  margin-bottom: var(--space-3);
+}
+
+.modal p {
+  margin-bottom: var(--space-5);
+}
+
+.modal button {
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--color-accent);
+  color: #fff;
+  padding: 0.7rem 1.1rem;
+}
+
+.closing {
+  animation: fade-out 0.28s var(--ease-out) forwards;
+}
+
+.closing .modal {
+  animation: pop-down 0.28s var(--ease-out) forwards;
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pop-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes pop-down {
+  to { opacity: 0; transform: translateY(25px); }
+}
